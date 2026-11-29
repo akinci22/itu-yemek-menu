@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-14",
+  "meal": "dinner",
+  "label": "Akşam Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Kremalı Mantar Çorbası",
+      "category": "soup",
+      "kcal": 131.2,
+      "protein": 2,
+      "carb": 7.7,
+      "fat": 10.2,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Izgara Köfte",
+      "category": "main",
+      "kcal": 309.8,
+      "protein": 20.9,
+      "carb": 14.3,
+      "fat": 21,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Soslu Makarna",
+      "category": "side",
+      "kcal": 303.8,
+      "protein": 8,
+      "carb": 43.7,
+      "fat": 9.8,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Havuç Tarator",
+      "category": "extra",
+      "kcal": 193.6,
+      "protein": 4.9,
+      "carb": 12.6,
+      "fat": 14,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Meyve Suyu",
+      "category": "extra",
+      "kcal": 239,
+      "protein": 1.2,
+      "carb": 57,
+      "fat": 0.2,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Sebze Garnitür (haşlanmış)",
+      "category": "extra",
+      "kcal": 81,
+      "protein": 1.7,
+      "carb": 9.1,
+      "fat": 3.3,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-11-29T22:57:35.790Z"
+}
