@@ -5,54 +5,54 @@
   "dishes": [
     {
       "id": 0,
-      "name": "Ezogelin Çorbası",
+      "name": "Mercimek Çorbası",
       "category": "soup",
-      "kcal": 197.1,
-      "protein": 7.4,
-      "carb": 19.2,
-      "fat": 8.5,
+      "kcal": 186.8,
+      "protein": 8.4,
+      "carb": 17.1,
+      "fat": 8.1,
       "vegetarian": false
     },
     {
       "id": 0,
-      "name": "Patlıcan Musakka",
+      "name": "Fırın Balık (uskumru)",
       "category": "main",
-      "kcal": 217.1,
-      "protein": 9.9,
-      "carb": 7,
-      "fat": 17.4,
+      "kcal": 391.2,
+      "protein": 31.4,
+      "carb": 0,
+      "fat": 37.1,
       "vegetarian": false
     },
     {
       "id": 0,
-      "name": "Nohutlu Pirinç Pilavı",
+      "name": "Arrabiata Soslu Makarna",
       "category": "side",
-      "kcal": 390.1,
-      "protein": 7.8,
-      "carb": 59.4,
-      "fat": 12.9,
+      "kcal": 311.8,
+      "protein": 8,
+      "carb": 45.8,
+      "fat": 9.8,
       "vegetarian": false
     },
     {
       "id": 0,
-      "name": "Mısırlı Yoğurt",
+      "name": "Tahinli Cevizli Kabak Tatlısı",
       "category": "extra",
-      "kcal": 113.1,
-      "protein": 6.1,
-      "carb": 8.4,
-      "fat": 5.9,
+      "kcal": 426.7,
+      "protein": 3.1,
+      "carb": 87.5,
+      "fat": 6.3,
       "vegetarian": false
     },
     {
       "id": 0,
-      "name": "Fındıklı Krem Şokola",
+      "name": "Şalgam Suyu",
       "category": "extra",
-      "kcal": 301,
-      "protein": 5.5,
-      "carb": 51.7,
-      "fat": 6.8,
+      "kcal": 15,
+      "protein": 0,
+      "carb": 3.5,
+      "fat": 0,
       "vegetarian": false
     }
   ],
-  "capturedAt": "2026-11-29T22:57:25.504Z"
+  "capturedAt": "2026-11-30T23:30:49.191Z"
 }
