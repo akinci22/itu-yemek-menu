@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-17",
+  "meal": "lunch",
+  "label": "Öğle Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Erzincan Çorbası",
+      "category": "soup",
+      "kcal": 114.1,
+      "protein": 4,
+      "carb": 10.3,
+      "fat": 7.1,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Etli Kuru Fasulye",
+      "category": "main",
+      "kcal": 287.4,
+      "protein": 20.6,
+      "carb": 23.2,
+      "fat": 14,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Melek Pilavı",
+      "category": "side",
+      "kcal": 376.4,
+      "protein": 6.2,
+      "carb": 60.3,
+      "fat": 12.5,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Haydari",
+      "category": "extra",
+      "kcal": 156.5,
+      "protein": 6.4,
+      "carb": 6,
+      "fat": 8,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Karışık Turşu",
+      "category": "extra",
+      "kcal": 36.1,
+      "protein": 1.3,
+      "carb": 6.1,
+      "fat": 0.3,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-03T12:46:39.715Z"
+}
