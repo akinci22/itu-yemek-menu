@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-18",
+  "meal": "lunch",
+  "label": "Öğle Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Tarhana Çorbası",
+      "category": "soup",
+      "kcal": 102.8,
+      "protein": 0.3,
+      "carb": 0.6,
+      "fat": 5.1,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Hamburger Köfte",
+      "category": "main",
+      "kcal": 353.8,
+      "protein": 21.4,
+      "carb": 17.1,
+      "fat": 24.1,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Mantarlı Makarna",
+      "category": "side",
+      "kcal": 292.2,
+      "protein": 8.1,
+      "carb": 42.4,
+      "fat": 9.8,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Ayran",
+      "category": "extra",
+      "kcal": 91.4,
+      "protein": 4.8,
+      "carb": 6.2,
+      "fat": 5,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Havuç Lahana Salatası",
+      "category": "extra",
+      "kcal": 148.8,
+      "protein": 1.9,
+      "carb": 8.6,
+      "fat": 10.4,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Garnitür Patates Püresi",
+      "category": "extra",
+      "kcal": 86.4,
+      "protein": 2.2,
+      "carb": 13.8,
+      "fat": 1,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-04T19:19:39.095Z"
+}
