@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-20",
+  "meal": "dinner",
+  "label": "Akşam Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Tel Şehriyeli Havuç Çorbası",
+      "category": "soup",
+      "kcal": 125.7,
+      "protein": 1.7,
+      "carb": 10,
+      "fat": 8.2,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Fırın Piliç Baget",
+      "category": "main",
+      "kcal": 368.6,
+      "protein": 24.7,
+      "carb": 0.2,
+      "fat": 29.9,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Fesleğenli Makarna",
+      "category": "side",
+      "kcal": 291.8,
+      "protein": 7.6,
+      "carb": 42.5,
+      "fat": 9.7,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Havuç-turp Salatası",
+      "category": "extra",
+      "kcal": 139.6,
+      "protein": 1.4,
+      "carb": 8.1,
+      "fat": 10.3,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Kabak Tarator",
+      "category": "extra",
+      "kcal": 191.5,
+      "protein": 6.7,
+      "carb": 7.3,
+      "fat": 14.7,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Garnitür Elma Dilim Patates Kızartması",
+      "category": "extra",
+      "kcal": 162.6,
+      "protein": 3.1,
+      "carb": 19.5,
+      "fat": 7,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-05T22:54:19.316Z"
+}
