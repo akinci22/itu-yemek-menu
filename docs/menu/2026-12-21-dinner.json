@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-21",
+  "meal": "dinner",
+  "label": "Akşam Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Düğün Çorbası",
+      "category": "soup",
+      "kcal": 113.6,
+      "protein": 4.7,
+      "carb": 8.6,
+      "fat": 7.9,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Etli Taze Fasulye",
+      "category": "main",
+      "kcal": 184.8,
+      "protein": 12.3,
+      "carb": 9.5,
+      "fat": 13.5,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Nohutlu Pirinç Pilavı",
+      "category": "side",
+      "kcal": 390.1,
+      "protein": 7.8,
+      "carb": 59.4,
+      "fat": 12.9,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Tiramisu",
+      "category": "extra",
+      "kcal": 135,
+      "protein": 1.9,
+      "carb": 16.5,
+      "fat": 6.3,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Cacık",
+      "category": "extra",
+      "kcal": 74.5,
+      "protein": 4.2,
+      "carb": 5.2,
+      "fat": 4.9,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-06T23:01:20.206Z"
+}
