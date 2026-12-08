@@ -35,16 +35,6 @@
     },
     {
       "id": 0,
-      "name": "Şambali Tatlısı",
-      "category": "extra",
-      "kcal": 435.9,
-      "protein": 4.6,
-      "carb": 101.7,
-      "fat": 1.5,
-      "vegetarian": false
-    },
-    {
-      "id": 0,
       "name": "Nohut Salatası",
       "category": "extra",
       "kcal": 166.4,
@@ -52,7 +42,17 @@
       "carb": 21.1,
       "fat": 2.3,
       "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Cevizli Baklava",
+      "category": "extra",
+      "kcal": 404.9,
+      "protein": 4.6,
+      "carb": 57.9,
+      "fat": 18.8,
+      "vegetarian": false
     }
   ],
-  "capturedAt": "2026-12-08T05:30:17.531Z"
+  "capturedAt": "2026-12-08T21:59:50.362Z"
 }
