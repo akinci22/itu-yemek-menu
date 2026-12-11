@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-25",
+  "meal": "dinner",
+  "label": "Akşam Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Yayla Çorbası",
+      "category": "soup",
+      "kcal": 121,
+      "protein": 2.4,
+      "carb": 12,
+      "fat": 7.3,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Soya Soslu Piliç Kavurma",
+      "category": "main",
+      "kcal": 505.8,
+      "protein": 26.4,
+      "carb": 0.7,
+      "fat": 44.7,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Fesleğenli Makarna",
+      "category": "side",
+      "kcal": 291.8,
+      "protein": 7.6,
+      "carb": 42.5,
+      "fat": 9.7,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Havuçlu Kereviz",
+      "category": "extra",
+      "kcal": 224.5,
+      "protein": 3.5,
+      "carb": 6.9,
+      "fat": 20.4,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Armut",
+      "category": "extra",
+      "kcal": 93.6,
+      "protein": 0.9,
+      "carb": 22.3,
+      "fat": 0.5,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-11T03:42:25.028Z"
+}
