@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-26",
+  "meal": "lunch",
+  "label": "Öğle Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Tarhana Çorbası",
+      "category": "soup",
+      "kcal": 102.8,
+      "protein": 0.3,
+      "carb": 0.6,
+      "fat": 5.1,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Tas Kebabı",
+      "category": "main",
+      "kcal": 251.8,
+      "protein": 27.1,
+      "carb": 3.4,
+      "fat": 25,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Bulgur Pilavı",
+      "category": "side",
+      "kcal": 317.7,
+      "protein": 5.4,
+      "carb": 39.3,
+      "fat": 12.6,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Mısırlı Yoğurt",
+      "category": "extra",
+      "kcal": 113.1,
+      "protein": 6.1,
+      "carb": 8.4,
+      "fat": 5.9,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Brokoli Salatası",
+      "category": "extra",
+      "kcal": 90.9,
+      "protein": 3.7,
+      "carb": 4.5,
+      "fat": 5.3,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Garnitür Patates Püresi",
+      "category": "extra",
+      "kcal": 86.4,
+      "protein": 2.2,
+      "carb": 13.8,
+      "fat": 1,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-12T03:35:38.091Z"
+}

@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-26",
+  "meal": "dinner",
+  "label": "Akşam Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Alaca Çorbası",
+      "category": "soup",
+      "kcal": 178.2,
+      "protein": 4.9,
+      "carb": 17,
+      "fat": 8.6,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Kıymalı Kapuska",
+      "category": "main",
+      "kcal": 177,
+      "protein": 10.7,
+      "carb": 12.2,
+      "fat": 11.9,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Fırın Makarna",
+      "category": "side",
+      "kcal": 413.2,
+      "protein": 12.2,
+      "carb": 41.8,
+      "fat": 24,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Cevizli Tel Kadayıf",
+      "category": "extra",
+      "kcal": 423.4,
+      "protein": 3.1,
+      "carb": 65.3,
+      "fat": 18.5,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Yoğurt",
+      "category": "extra",
+      "kcal": 88.5,
+      "protein": 5.9,
+      "carb": 6.6,
+      "fat": 5.7,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-12T03:35:38.447Z"
+}
