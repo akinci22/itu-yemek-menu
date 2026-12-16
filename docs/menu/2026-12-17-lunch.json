@@ -17,10 +17,10 @@
       "id": 0,
       "name": "Etli Kuru Fasulye",
       "category": "main",
-      "kcal": 287.4,
-      "protein": 20.6,
+      "kcal": 293.7,
+      "protein": 21.6,
       "carb": 23.2,
-      "fat": 14,
+      "fat": 14.7,
       "vegetarian": false
     },
     {
@@ -54,5 +54,5 @@
       "vegetarian": false
     }
   ],
-  "capturedAt": "2026-12-15T13:06:41.333Z"
+  "capturedAt": "2026-12-16T04:49:22.179Z"
 }
