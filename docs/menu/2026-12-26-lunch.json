@@ -45,12 +45,12 @@
     },
     {
       "id": 0,
-      "name": "Brokoli Salatası",
+      "name": "Mandalina",
       "category": "extra",
-      "kcal": 90.9,
-      "protein": 3.7,
-      "carb": 4.5,
-      "fat": 5.3,
+      "kcal": 90,
+      "protein": 1.3,
+      "carb": 18.2,
+      "fat": 0.5,
       "vegetarian": false
     },
     {
@@ -64,5 +64,5 @@
       "vegetarian": false
     }
   ],
-  "capturedAt": "2026-12-16T23:18:12.356Z"
+  "capturedAt": "2026-12-17T16:47:23.592Z"
 }
