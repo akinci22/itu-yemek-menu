@@ -15,6 +15,16 @@
     },
     {
       "id": 0,
+      "name": "Fırında Somon",
+      "category": "main",
+      "kcal": 350.7,
+      "protein": 32,
+      "carb": 0.2,
+      "fat": 23.7,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
       "name": "Sebzeli Arpa Şehriye Pilavı",
       "category": "side",
       "kcal": 302.2,
@@ -54,5 +64,5 @@
       "vegetarian": false
     }
   ],
-  "capturedAt": "2026-12-17T20:53:06.660Z"
+  "capturedAt": "2026-12-18T16:26:10.897Z"
 }
