@@ -15,12 +15,12 @@
     },
     {
       "id": 0,
-      "name": "Kıymalı Ispanak",
+      "name": "Etli Türlü",
       "category": "main",
-      "kcal": 134.5,
-      "protein": 10,
-      "carb": 5.8,
-      "fat": 9.5,
+      "kcal": 230.9,
+      "protein": 15.5,
+      "carb": 13.6,
+      "fat": 15.6,
       "vegetarian": false
     },
     {
@@ -45,14 +45,14 @@
     },
     {
       "id": 0,
-      "name": "Haydari",
+      "name": "Cacık",
       "category": "extra",
-      "kcal": 156.5,
-      "protein": 6.4,
-      "carb": 6,
-      "fat": 8,
+      "kcal": 74.5,
+      "protein": 4.2,
+      "carb": 5.2,
+      "fat": 4.9,
       "vegetarian": false
     }
   ],
-  "capturedAt": "2026-12-24T21:46:05.770Z"
+  "capturedAt": "2026-12-25T17:18:21.927Z"
 }
