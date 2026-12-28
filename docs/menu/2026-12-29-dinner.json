@@ -45,14 +45,14 @@
     },
     {
       "id": 0,
-      "name": "Kırmızı Pancar Turşusu",
+      "name": "Karışık Turşu",
       "category": "extra",
-      "kcal": 54,
-      "protein": 1.9,
-      "carb": 10.3,
-      "fat": 0.2,
+      "kcal": 36.1,
+      "protein": 1.3,
+      "carb": 6.1,
+      "fat": 0.3,
       "vegetarian": false
     }
   ],
-  "capturedAt": "2026-12-27T21:13:13.978Z"
+  "capturedAt": "2026-12-28T20:58:28.584Z"
 }
