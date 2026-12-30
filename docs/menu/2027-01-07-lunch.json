@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-07",
+  "meal": "lunch",
+  "label": "Öğle Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Tarhana Çorbası",
+      "category": "soup",
+      "kcal": 102.8,
+      "protein": 0.3,
+      "carb": 0.6,
+      "fat": 5.1,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Mantar Soslu Piliç Izgara",
+      "category": "main",
+      "kcal": 606.6,
+      "protein": 32.4,
+      "carb": 4.4,
+      "fat": 51.8,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Zeytinyağlı Ispanak",
+      "category": "side",
+      "kcal": 84.1,
+      "protein": 3.6,
+      "carb": 2.3,
+      "fat": 6.4,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Kısır",
+      "category": "extra",
+      "kcal": 186.1,
+      "protein": 4.2,
+      "carb": 30.3,
+      "fat": 3.5,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Yoğurtlu Yeşil Mercimek Salatası",
+      "category": "extra",
+      "kcal": 230.3,
+      "protein": 8.5,
+      "carb": 18.2,
+      "fat": 14.6,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Garnitür Arpa Şehriye Pilavı",
+      "category": "extra",
+      "kcal": 200.1,
+      "protein": 5.6,
+      "carb": 31.7,
+      "fat": 5.5,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-30T17:52:41.657Z"
+}

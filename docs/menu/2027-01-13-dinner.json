@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-13",
+  "meal": "dinner",
+  "label": "Akşam Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Mahluta Çorbası",
+      "category": "soup",
+      "kcal": 178.2,
+      "protein": 8,
+      "carb": 17.9,
+      "fat": 7,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Kıymalı Ispanak",
+      "category": "main",
+      "kcal": 134.5,
+      "protein": 10,
+      "carb": 5.8,
+      "fat": 9.5,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Yoğurtlu Mantı Makarna",
+      "category": "side",
+      "kcal": 311.6,
+      "protein": 10,
+      "carb": 39.5,
+      "fat": 13.2,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Portakallı Revani",
+      "category": "extra",
+      "kcal": 330.3,
+      "protein": 4,
+      "carb": 74.8,
+      "fat": 3,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Nohut Salatası",
+      "category": "extra",
+      "kcal": 166.4,
+      "protein": 8.7,
+      "carb": 21.1,
+      "fat": 2.3,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-30T17:52:48.871Z"
+}

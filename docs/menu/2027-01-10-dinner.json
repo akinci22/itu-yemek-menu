@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-10",
+  "meal": "dinner",
+  "label": "Akşam Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Ezogelin Çorbası",
+      "category": "soup",
+      "kcal": 197.1,
+      "protein": 7.4,
+      "carb": 19.2,
+      "fat": 8.5,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Harput Köfte",
+      "category": "main",
+      "kcal": 411.2,
+      "protein": 23.8,
+      "carb": 20.5,
+      "fat": 26,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Pirinç Pilavı",
+      "category": "side",
+      "kcal": 363.8,
+      "protein": 5.6,
+      "carb": 58.3,
+      "fat": 12.5,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Kırmızı Pancar Turşusu",
+      "category": "extra",
+      "kcal": 54,
+      "protein": 1.9,
+      "carb": 10.3,
+      "fat": 0.2,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Portakal",
+      "category": "extra",
+      "kcal": 90,
+      "protein": 2,
+      "carb": 16.6,
+      "fat": 0.4,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-30T17:52:44.704Z"
+}

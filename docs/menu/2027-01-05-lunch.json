@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-05",
+  "meal": "lunch",
+  "label": "Öğle Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Ezogelin Çorbası",
+      "category": "soup",
+      "kcal": 197.1,
+      "protein": 7.4,
+      "carb": 19.2,
+      "fat": 8.5,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Hamburger",
+      "category": "main",
+      "kcal": 735.1,
+      "protein": 34,
+      "carb": 72.6,
+      "fat": 35,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Hardallı Patates Salatası",
+      "category": "side",
+      "kcal": 178.2,
+      "protein": 2.5,
+      "carb": 13.9,
+      "fat": 12.9,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Kola",
+      "category": "extra",
+      "kcal": 105,
+      "protein": 0,
+      "carb": 26.3,
+      "fat": 0,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Fındıklı Krem Şokola",
+      "category": "extra",
+      "kcal": 301,
+      "protein": 5.5,
+      "carb": 51.7,
+      "fat": 6.8,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2026-12-30T17:52:40.015Z"
+}
