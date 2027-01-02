@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-17",
+  "meal": "lunch",
+  "label": "Öğle Yemeği Menüsü",
+  "dishes": [
+    {
+      "id": 0,
+      "name": "Tel Şehriye Çorbası",
+      "category": "soup",
+      "kcal": 113.9,
+      "protein": 2,
+      "carb": 11,
+      "fat": 6.2,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Çoban Kavurma",
+      "category": "main",
+      "kcal": 248.4,
+      "protein": 26.8,
+      "carb": 1.6,
+      "fat": 26,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "İç Pilav",
+      "category": "side",
+      "kcal": 358,
+      "protein": 5.5,
+      "carb": 59,
+      "fat": 11.3,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Rus Salatası",
+      "category": "extra",
+      "kcal": 203,
+      "protein": 5.1,
+      "carb": 13.5,
+      "fat": 15.7,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Havuç-turp Salatası",
+      "category": "extra",
+      "kcal": 139.6,
+      "protein": 1.4,
+      "carb": 8.1,
+      "fat": 10.3,
+      "vegetarian": false
+    },
+    {
+      "id": 0,
+      "name": "Garnitür Küp Patates Kızartması",
+      "category": "extra",
+      "kcal": 202,
+      "protein": 3.5,
+      "carb": 23,
+      "fat": 9.9,
+      "vegetarian": false
+    }
+  ],
+  "capturedAt": "2027-01-02T21:20:08.816Z"
+}
